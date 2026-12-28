@@ -93,4 +93,4 @@ Nenhuma atualização adicional é feita. O algoritmo termina antecipadamente.
 
 ## Execução do Código
 
-Para rodar o código com este grafo, utilize o script `bellman_ford.py` disponível neste repositório.
+Para rodar o código com este grafo, utilize o script `Bellman-Ford.py` disponível neste repositório.
