@@ -94,3 +94,9 @@ Nenhuma atualização adicional é feita. O algoritmo termina antecipadamente.
 ## Execução do Código
 
 Para rodar o código com este grafo, utilize o script `Bellman-Ford.py` disponível neste repositório.
+
+---
+
+### Continue na trilha
+
+Este repositório faz parte da trilha **Teoria dos Grafos**. Próximo passo: [Floyd-Warshall](https://github.com/rodrygofesantos/Floyd-Warshall). Veja todas as trilhas no [perfil do Prof. Rodrigo Fernandes dos Santos](https://github.com/rodrygofesantos).
